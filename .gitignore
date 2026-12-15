@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+raw_data/x1dints_compact/x1d_rows.npz
+raw_data/x1dints_compact/x1dints_channel_background.npy
+raw_data/x1dints_compact/x1dints_channel_flux.npy

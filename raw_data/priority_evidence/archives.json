@@ -1,0 +1,1669 @@
+{
+  "caom": {
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "utc": "2026-12-15T19:39:12.148905+00:00",
+    "status": 200,
+    "sha256": "5073e3bae65cc9a501fb1cf85e106f456b9501994c16fc5ca7938b385e7c50f5",
+    "size": 8729
+  },
+  "manifest": {
+    "url": "https://mast.stsci.edu/api/v0/invoke",
+    "utc": "2026-12-15T19:42:28.715683+00:00",
+    "status": 200,
+    "sha256": "0424c7d8898f5746ed18b6de63babba29e7106c21e165fa0161bb67ac3be4772",
+    "size": 462728
+  },
+  "associations": [
+    {
+      "intentType": "science",
+      "obs_collection": "JWST",
+      "provenance_name": "CALJWST",
+      "instrument_name": "MIRI/SLITLESS",
+      "project": "JWST",
+      "filters": "P750L",
+      "wave_region": "INFRARED",
+      "target_name": "Background",
+      "target_classification": "Calibration; Telescope/sky background",
+      "obs_id": "jw08739002001_02101_00001-seg001_mirimage",
+      "s_ra": 326.8607500000001,
+      "s_dec": 6.610277777777777,
+      "dataproduct_type": "timeseries",
+      "proposal_pi": "Hon, Marc Teng Yen",
+      "calib_level": 2,
+      "t_min": 60959.04184412037,
+      "t_max": 60959.04215520834,
+      "t_exptime": 26.878,
+      "wavelength_region": "INFRARED",
+      "em_min": 5000,
+      "em_max": 10000,
+      "obs_title": "Precise Direct Interior Composition Measurements of a New Disintegrating Terrestrial Planet",
+      "t_obs_release": 61324.44046298,
+      "proposal_id": "8739",
+      "proposal_type": "GO",
+      "sequence_number": -999,
+      "s_region": "POLYGON 326.86118902 6.60093889 326.8590079 6.60110833 326.85999218 6.61390833 326.86215658 6.61373611 326.86118902 6.60093889",
+      "jpegURL": "mast:JWST/product/jw08739002001_02101_00001-seg001_mirimage_ramp.jpg",
+      "dataURL": "mast:JWST/product/jw08739002001_02101_00001-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "mtFlag": false,
+      "srcDen": null,
+      "obsid": 355433033,
+      "objID": 1220941526,
+      "wave_min": 5000,
+      "wave_max": 10000
+    },
+    {
+      "intentType": "science",
+      "obs_collection": "JWST",
+      "provenance_name": "CALJWST",
+      "instrument_name": "MIRI/SLITLESS",
+      "project": "JWST",
+      "filters": "P750L",
+      "wave_region": "INFRARED",
+      "target_name": "Background",
+      "target_classification": "Calibration; Telescope/sky background",
+      "obs_id": "jw08739002001_02101_00004-seg001_mirimage",
+      "s_ra": 326.8607500000001,
+      "s_dec": 6.610277777777777,
+      "dataproduct_type": "timeseries",
+      "proposal_pi": "Hon, Marc Teng Yen",
+      "calib_level": 2,
+      "t_min": 60959.04376412037,
+      "t_max": 60959.04407520833,
+      "t_exptime": 26.878,
+      "wavelength_region": "INFRARED",
+      "em_min": 5000,
+      "em_max": 10000,
+      "obs_title": "Precise Direct Interior Composition Measurements of a New Disintegrating Terrestrial Planet",
+      "t_obs_release": 61324.44043983,
+      "proposal_id": "8739",
+      "proposal_type": "GO",
+      "sequence_number": -999,
+      "s_region": "POLYGON 326.86118902 6.60093889 326.8590079 6.60110833 326.85999218 6.61390833 326.86215658 6.61373611 326.86118902 6.60093889",
+      "jpegURL": "mast:JWST/product/jw08739002001_02101_00004-seg001_mirimage_ramp.jpg",
+      "dataURL": "mast:JWST/product/jw08739002001_02101_00004-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "mtFlag": false,
+      "srcDen": null,
+      "obsid": 355433035,
+      "objID": 1220941528,
+      "wave_min": 5000,
+      "wave_max": 10000
+    },
+    {
+      "intentType": "science",
+      "obs_collection": "JWST",
+      "provenance_name": "CALJWST",
+      "instrument_name": "MIRI/SLITLESS",
+      "project": "JWST",
+      "filters": "P750L",
+      "wave_region": "INFRARED",
+      "target_name": "Background",
+      "target_classification": "Calibration; Telescope/sky background",
+      "obs_id": "jw08739002001_02101_00005-seg001_mirimage",
+      "s_ra": 326.8607500000001,
+      "s_dec": 6.610277777777777,
+      "dataproduct_type": "timeseries",
+      "proposal_pi": "Hon, Marc Teng Yen",
+      "calib_level": 2,
+      "t_min": 60959.04434560186,
+      "t_max": 60959.04465668982,
+      "t_exptime": 26.878,
+      "wavelength_region": "INFRARED",
+      "em_min": 5000,
+      "em_max": 10000,
+      "obs_title": "Precise Direct Interior Composition Measurements of a New Disintegrating Terrestrial Planet",
+      "t_obs_release": 61324.43559031,
+      "proposal_id": "8739",
+      "proposal_type": "GO",
+      "sequence_number": -999,
+      "s_region": "POLYGON 326.86118902 6.60093889 326.8590079 6.60110833 326.85999218 6.61390833 326.86215658 6.61373611 326.86118902 6.60093889",
+      "jpegURL": "mast:JWST/product/jw08739002001_02101_00005-seg001_mirimage_ramp.jpg",
+      "dataURL": "mast:JWST/product/jw08739002001_02101_00005-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "mtFlag": false,
+      "srcDen": null,
+      "obsid": 355433037,
+      "objID": 1220941540,
+      "wave_min": 5000,
+      "wave_max": 10000
+    },
+    {
+      "intentType": "science",
+      "obs_collection": "JWST",
+      "provenance_name": "CALJWST",
+      "instrument_name": "MIRI/SLITLESS",
+      "project": "JWST",
+      "filters": "P750L",
+      "wave_region": "INFRARED",
+      "target_name": "Background",
+      "target_classification": "Calibration; Telescope/sky background",
+      "obs_id": "jw08739002001_02101_00002-seg001_mirimage",
+      "s_ra": 326.8607500000001,
+      "s_dec": 6.610277777777777,
+      "dataproduct_type": "timeseries",
+      "proposal_pi": "Hon, Marc Teng Yen",
+      "calib_level": 2,
+      "t_min": 60959.04248412037,
+      "t_max": 60959.04279520833,
+      "t_exptime": 26.878,
+      "wavelength_region": "INFRARED",
+      "em_min": 5000,
+      "em_max": 10000,
+      "obs_title": "Precise Direct Interior Composition Measurements of a New Disintegrating Terrestrial Planet",
+      "t_obs_release": 61324.43967589,
+      "proposal_id": "8739",
+      "proposal_type": "GO",
+      "sequence_number": -999,
+      "s_region": "POLYGON 326.86118902 6.60093889 326.8590079 6.60110833 326.85999218 6.61390833 326.86215658 6.61373611 326.86118902 6.60093889",
+      "jpegURL": "mast:JWST/product/jw08739002001_02101_00002-seg001_mirimage_ramp.jpg",
+      "dataURL": "mast:JWST/product/jw08739002001_02101_00002-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "mtFlag": false,
+      "srcDen": null,
+      "obsid": 355433036,
+      "objID": 1220941693,
+      "wave_min": 5000,
+      "wave_max": 10000
+    },
+    {
+      "intentType": "science",
+      "obs_collection": "JWST",
+      "provenance_name": "CALJWST",
+      "instrument_name": "MIRI/SLITLESS",
+      "project": "JWST",
+      "filters": "P750L",
+      "wave_region": "INFRARED",
+      "target_name": "Background",
+      "target_classification": "Calibration; Telescope/sky background",
+      "obs_id": "jw08739002001_02101_00003-seg001_mirimage",
+      "s_ra": 326.8607500000001,
+      "s_dec": 6.610277777777777,
+      "dataproduct_type": "timeseries",
+      "proposal_pi": "Hon, Marc Teng Yen",
+      "calib_level": 2,
+      "t_min": 60959.04311226852,
+      "t_max": 60959.04342335648,
+      "t_exptime": 26.878,
+      "wavelength_region": "INFRARED",
+      "em_min": 5000,
+      "em_max": 10000,
+      "obs_title": "Precise Direct Interior Composition Measurements of a New Disintegrating Terrestrial Planet",
+      "t_obs_release": 61324.43506942,
+      "proposal_id": "8739",
+      "proposal_type": "GO",
+      "sequence_number": -999,
+      "s_region": "POLYGON 326.86118902 6.60093889 326.8590079 6.60110833 326.85999218 6.61390833 326.86215658 6.61373611 326.86118902 6.60093889",
+      "jpegURL": "mast:JWST/product/jw08739002001_02101_00003-seg001_mirimage_ramp.jpg",
+      "dataURL": "mast:JWST/product/jw08739002001_02101_00003-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "mtFlag": false,
+      "srcDen": null,
+      "obsid": 355433034,
+      "objID": 1220942288,
+      "wave_min": 5000,
+      "wave_max": 10000
+    },
+    {
+      "intentType": "science",
+      "obs_collection": "JWST",
+      "provenance_name": "CALJWST",
+      "instrument_name": "MIRI/SLITLESS",
+      "project": "JWST",
+      "filters": "P750L",
+      "wave_region": "INFRARED",
+      "target_name": "BD+05-4868",
+      "target_classification": "Star; K dwarfs",
+      "obs_id": "jw08739-o001_t001_miri_p750l-slitlessprism",
+      "s_ra": 326.8619943667078,
+      "s_dec": 6.605622074334224,
+      "dataproduct_type": "timeseries",
+      "proposal_pi": "Hon, Marc Teng Yen",
+      "calib_level": 3,
+      "t_min": 60957.45404009259,
+      "t_max": 60959.02408879629,
+      "t_exptime": 1056591.8,
+      "wavelength_region": "INFRARED",
+      "em_min": 5000,
+      "em_max": 10000,
+      "obs_title": "Precise Direct Interior Composition Measurements of a New Disintegrating Terrestrial Planet",
+      "t_obs_release": 61324.46775461,
+      "proposal_id": "8739",
+      "proposal_type": "GO",
+      "sequence_number": -999,
+      "s_region": "POLYGON 326.852625621 6.604903216 326.852751645 6.607100737 326.86560127 6.606478705 326.865466623 6.60428783",
+      "jpegURL": "mast:JWST/product/jw08739-o001_t001_miri_p750l-slitlessprism_x1dints.png",
+      "dataURL": "mast:JWST/product/jw08739-o001_t001_miri_p750l-slitlessprism_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "mtFlag": false,
+      "srcDen": null,
+      "obsid": 355433102,
+      "objID": 1220943790,
+      "wave_min": 5000,
+      "wave_max": 10000
+    }
+  ],
+  "products": [
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739-o001_t001_miri_p750l-slitlessprism_whtlt.ecsv",
+      "utc": "2026-12-15T19:44:39.252364+00:00",
+      "status": 200,
+      "sha256": "85aa6d99a384f7bbff03753596e995b23fc5ba0e88bc11cf3028675132f10d15",
+      "size": 2696305,
+      "productFilename": "jw08739-o001_t001_miri_p750l-slitlessprism_whtlt.ecsv",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739-o001_t001_miri_p750l-slitlessprism_whtlt.ecsv",
+      "obs_id": "jw08739-o001_t001_miri_p750l-slitlessprism"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:41.221084+00:00",
+      "status": 200,
+      "sha256": "92fec2b62c295e91cf38f36ac7da33ef5f512e935847b97322db30f24937cecc",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg001_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:53:32.567588+00:00",
+      "status": 200,
+      "sha256": "ccc3e5d80f62b24faa406bbeef038d5319d110ea8625e9ce868a861744e76e7a",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00001-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg001_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg002_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:42.893475+00:00",
+      "status": 200,
+      "sha256": "cb4126bbbec84cb166245486907e221eb15cad00f7168a86cd45e1c248041f3d",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg002_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg002_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg002_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:53:37.849693+00:00",
+      "status": 200,
+      "sha256": "2d48f3e2e63cba8ab9aa869139a968600486c7bd5ebe6f4ca845f6c5369bedaa",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00001-seg002_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg002_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg003_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:44.546378+00:00",
+      "status": 200,
+      "sha256": "7ffc64e4f6f6c91ba38f91b824845f2d8dc31ec2b7cfeaf1678210aabd1e230b",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg003_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg003_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg003_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:53:42.965690+00:00",
+      "status": 200,
+      "sha256": "ef206fe7b41c6c5d4b4984d444b29caca53d0b03d7b72acded10fafcba132078",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00001-seg003_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg003_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg004_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:46.258913+00:00",
+      "status": 200,
+      "sha256": "9d454f6347158735be0dbf7094ca8aac3bbbb9762dc976c9301c1716eee86f28",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg004_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg004_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg004_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:53:48.721405+00:00",
+      "status": 200,
+      "sha256": "bd44f6ffa083089469eea59ebd9881799957d500e769b31fe477c40cb929494c",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00001-seg004_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg004_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg005_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:47.925020+00:00",
+      "status": 200,
+      "sha256": "66f416c2daaddc50b2a665f4908c49eac0e44516cc328a82c25c9155e98a2f54",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg005_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg005_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg005_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:45:54.153488+00:00",
+      "status": 200,
+      "sha256": "f7932f536a555cdcc3eb9486e04bcdbcaa76be30ed0451134fee0a19e74a522d",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00001-seg005_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg005_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg006_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:49.604447+00:00",
+      "status": 200,
+      "sha256": "05cefcadd74c2c3f74351768502b806a66186a761038fc688fff8b89fafafe0d",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg006_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg006_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg006_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:53:54.412559+00:00",
+      "status": 200,
+      "sha256": "45d9cdbd3a40f64a3be6f7aebe1ee783fcb0bfbb77eb8a008cf2fd2cb38730ca",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00001-seg006_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg006_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg007_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:51.379437+00:00",
+      "status": 200,
+      "sha256": "7d295148495f0be55612ec77dcc74aaa2ea87643d8d751846d94eb623b0f6d59",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg007_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg007_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg007_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:53:59.385228+00:00",
+      "status": 200,
+      "sha256": "fc17dca8b07b50bb1191ebedde28cd1879e3e98f7adc5c75b56d705151ce4d45",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00001-seg007_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg007_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg008_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:53.110033+00:00",
+      "status": 200,
+      "sha256": "4cadfdf0940b9e6387ec6f5ade001a525d9ed7d76be27b5c62f046ab81406dc2",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00001-seg008_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg008_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00001-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00001-seg008_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:04.230026+00:00",
+      "status": 200,
+      "sha256": "db13efd1188a0d29efcde51bda06414369998ba9851dc6dd895698157b43cefa",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00001-seg008_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00001-seg008_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00001-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:55.022755+00:00",
+      "status": 200,
+      "sha256": "c342e9e1c8e97f3644a282f8d808f87da2ef0a10b9fb36e7042c267ca2faa8ec",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg001_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:09.119827+00:00",
+      "status": 200,
+      "sha256": "c8c9c2aebcaccaec3f23059bd8f4ee95d38d0796e121a428e40e239cc99b2d50",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00002-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg001_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg002_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:56.697655+00:00",
+      "status": 200,
+      "sha256": "3c48ddb01e2bbf91527cc8cf16b0ca94c56d8aa29d9ae1a47d8aaf1722098a5f",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg002_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg002_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg002_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:36.581293+00:00",
+      "status": 200,
+      "sha256": "3e4c5567b45794de38644870da5deea23419b7e9681a7096099491f3d850e0a9",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00002-seg002_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg002_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg003_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:58.400270+00:00",
+      "status": 200,
+      "sha256": "0c9c4db8cd657bd1ba6aafd45420a4a6f4f2ac7fe17edcf16c27faa98edef145",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg003_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg003_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg003_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:45:59.456923+00:00",
+      "status": 200,
+      "sha256": "adb2e6a954a87617106557a905245710a16334200a6effc64601abad3b2b9682",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00002-seg003_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg003_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg004_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:00.098240+00:00",
+      "status": 200,
+      "sha256": "f5b335744abbdfc716217133a628bfb713613e65507b7818f79183cdcef49790",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg004_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg004_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg004_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:43.007302+00:00",
+      "status": 200,
+      "sha256": "f14607438c6be72d7097188fc66dc174ba3cd6c732dabbe77f46983abcb8fcc3",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00002-seg004_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg004_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg005_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:01.698254+00:00",
+      "status": 200,
+      "sha256": "67ed2afd9cf114e218cd903af7b65da5f5cbabef09d4b258c2150bf2ec739270",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg005_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg005_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg005_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:49.168761+00:00",
+      "status": 200,
+      "sha256": "c7a8b683fef748500015f67efb07beb95eafce89c22fb23c7f10c964d2e20703",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00002-seg005_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg005_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg006_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:03.328696+00:00",
+      "status": 200,
+      "sha256": "0fd41bea543574616604ebdf8375fd17d33167b67ff0e571ee9cc51c90f39252",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg006_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg006_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg006_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:54.889250+00:00",
+      "status": 200,
+      "sha256": "1be7987cf49d7a93fa2ef8b4dc8e6cc5b216d39f8ac835793b001dc8fa2b50a1",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00002-seg006_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg006_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg007_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:05.175400+00:00",
+      "status": 200,
+      "sha256": "930c1e9e1fedaa5c6e41a9afe2c7044d2ecaaee9d1bd6a37f47de2b2d8c05310",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg007_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg007_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg007_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:54:59.981816+00:00",
+      "status": 200,
+      "sha256": "f1cd15c032e5bd2482f68861c6a955863b08dcea308e3c3b06bb0a93869df21b",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00002-seg007_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg007_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg008_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:06.796981+00:00",
+      "status": 200,
+      "sha256": "0ffbdd107b3ff54258fbad4174050bf3255ce272afc764fde7ebef4ba61966fd",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00002-seg008_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg008_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00002-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00002-seg008_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:55:05.615946+00:00",
+      "status": 200,
+      "sha256": "037b3812d50a670c6141f9f639cd65593b04bc315f5733d3e4ee9ab0f59211d9",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00002-seg008_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00002-seg008_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00002-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:08.400444+00:00",
+      "status": 200,
+      "sha256": "92271a275fc865f79f27f832e6db96f1e593f8cbe90a9b7fa5fe4ad2251e836c",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg001_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:55:10.643348+00:00",
+      "status": 200,
+      "sha256": "fe88155d86f0ec4ff0273fd5f5fd6a15ee2eed6f05b4573b8103f322553a7b99",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00003-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg001_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg002_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:10.096581+00:00",
+      "status": 200,
+      "sha256": "c2439bd05651c736bc6e078fa361c3ffed7eefaa203068ef8cffb112d68b9311",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg002_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg002_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg002_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:55:16.167432+00:00",
+      "status": 200,
+      "sha256": "312e2022dfbd6f5d1845c1a5097b763c706ed44d5b3e4f672c03ea6f18b9e476",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00003-seg002_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg002_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg003_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:11.773233+00:00",
+      "status": 200,
+      "sha256": "fb14bf9181774a4e6870d472148f3d28ad0287061cc764527f541cfca4c91e4b",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg003_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg003_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg003_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:55:44.154746+00:00",
+      "status": 200,
+      "sha256": "8ed09a588c71eed60462c6f09df6a6adaf6cafd92b16cc29bf7c98bfe376bf0c",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00003-seg003_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg003_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg004_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:13.464038+00:00",
+      "status": 200,
+      "sha256": "1f35940231bf7c5d3c6fac692f9468af173d03087f2b68333e3db3080491edc3",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg004_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg004_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg004_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:55:50.148598+00:00",
+      "status": 200,
+      "sha256": "ff9129d40b2344013d1fe1ae445be359d12dd137579236561a252997872a608b",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00003-seg004_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg004_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg005_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:15.355642+00:00",
+      "status": 200,
+      "sha256": "fec45730673decb8b3cab00bdb5b7ed0d5c3e2ceedc17981bbf8e5edbbac642d",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg005_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg005_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg005_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:55:55.368199+00:00",
+      "status": 200,
+      "sha256": "0c6b0c54c0bdd7adfeaa9f2093f0cd0da87b55eda47619241d6e42dc1816da33",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00003-seg005_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg005_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg006_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:17.200719+00:00",
+      "status": 200,
+      "sha256": "fcbc0699ec152ebae41ef6576eb70c155530cb70a5506b67321edf9884ded75d",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg006_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg006_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg006_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:18.258876+00:00",
+      "status": 200,
+      "sha256": "bbc882f0e5bb138f49928184cd94f846380d505f5a2db6453ff2a64f9efb6499",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00003-seg006_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg006_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg007_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:18.938755+00:00",
+      "status": 200,
+      "sha256": "3d3f2054a19525c1315dedee63cd4c987b287aaad85ebf475702c50fb215288e",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg007_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg007_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg007_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:27.363190+00:00",
+      "status": 200,
+      "sha256": "148e70458ab503e513aa2bdd7f069200353032781dc673534771473e10647115",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00003-seg007_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg007_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg008_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:20.625790+00:00",
+      "status": 200,
+      "sha256": "48155368cb669031a22002906f10711f0e2815d653a7e6de4f585c186c336dee",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00003-seg008_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg008_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00003-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00003-seg008_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:34.701546+00:00",
+      "status": 200,
+      "sha256": "f52595f5844485e27e946689e48c4e508d34fac01cc59bed1e9b136ffc4bd10a",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00003-seg008_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00003-seg008_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00003-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:22.241301+00:00",
+      "status": 200,
+      "sha256": "152f963c8e44f0f7bb9cab83592680f6e3938a31b69eb3e60e70c6b23504f076",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg001_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:39.935107+00:00",
+      "status": 200,
+      "sha256": "f332043c9f97d42c141e1b9b81c09dcc7ec5c33a5383bd9d8f34dd6e34dad145",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00004-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg001_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg002_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:23.913156+00:00",
+      "status": 200,
+      "sha256": "e2ee7fdb7aa91c827b1013c44d4abc778bd0b264ea3659f9baff6c3489b45a5d",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg002_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg002_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg002_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:45.220139+00:00",
+      "status": 200,
+      "sha256": "22125dfd6bcb089efd167dcdc86ace2abfd3e0afe2405048e6251465e17cefe8",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00004-seg002_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg002_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg003_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:25.568305+00:00",
+      "status": 200,
+      "sha256": "07674c3c8f9198fbb9be1474ae93aa7ae96e025c48af909d18786bd052152194",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg003_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg003_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg003_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:50.041624+00:00",
+      "status": 200,
+      "sha256": "4f93515a7bceabda3f651f219e190b14f6acdf74d0894e0920e9368ac1fbc407",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00004-seg003_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg003_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg004_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:27.182158+00:00",
+      "status": 200,
+      "sha256": "fec44da97e3a2b9f005748470c91d7b21f042d5d6bd8a99f22611c215a51a65c",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg004_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg004_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg004_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:56:55.390931+00:00",
+      "status": 200,
+      "sha256": "37009297299c6718338f8dc65cee931338149cbcea61efd9437b9fe2c942c151",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00004-seg004_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg004_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg005_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:28.910680+00:00",
+      "status": 200,
+      "sha256": "eee92c84d0d713abdf312d2bb1a53eb77eec989cc3bc5abe2200fe2c95cfbd4d",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg005_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg005_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg005_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:01.644186+00:00",
+      "status": 200,
+      "sha256": "7ccc388563fbef1f2ed5b1dcc0c0028df15407ac7e5b6b878c16064b4217d283",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00004-seg005_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg005_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg006_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:30.615308+00:00",
+      "status": 200,
+      "sha256": "4b79c599a2b8c0b1e0abdd5cdef9e87b81d393d542535ff4d1effc2192d87e15",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg006_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg006_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg006_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:06.441261+00:00",
+      "status": 200,
+      "sha256": "4297f0fb378d4732db149996a0f4ce22137b9d2b6c21635be096245632974ca6",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00004-seg006_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg006_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg007_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:32.338924+00:00",
+      "status": 200,
+      "sha256": "f92ad6c66ff889b5ebc48dc1d76f3f43d3b0f599783b0942bb16b058dfb3133a",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg007_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg007_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg007_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:11.821890+00:00",
+      "status": 200,
+      "sha256": "33ec07e6581bdf11ce7fd6606bdfaf1c3a20fe0dee3c17995cb39f43af3bf591",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00004-seg007_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg007_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg008_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:34.054619+00:00",
+      "status": 200,
+      "sha256": "e62236115ed9e770f8fc50470cde28bb441f2c2e5471f8ced85142eddd5f5f72",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00004-seg008_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg008_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00004-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00004-seg008_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:18.291253+00:00",
+      "status": 200,
+      "sha256": "4f6fe8269ed418efe52f4d2af4ea977d0b36d992bf7e05b5c522d68bf9999d5b",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00004-seg008_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00004-seg008_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00004-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:40.758631+00:00",
+      "status": 200,
+      "sha256": "71f23ef7534e8b19ca399500bd5525a70072daeb42adf570e3340f74dac71ba8",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg001_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:23.431185+00:00",
+      "status": 200,
+      "sha256": "9d87fdd851f50c5e4f331af2e98d4336d9c1dd86f8d41019b714585fa9fc5ca5",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00005-seg001_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg001_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg002_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:42.433545+00:00",
+      "status": 200,
+      "sha256": "530dc8853107c948e6fc0eb77180f25889663ac7991770a7d47b05b7a177c873",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg002_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg002_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg002_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:28.182655+00:00",
+      "status": 200,
+      "sha256": "bde2a9ba851c92bc3331b360228351c53514eaba6f973c25b4801ba8d1decf39",
+      "size": 67104000,
+      "productFilename": "jw08739001001_04103_00005-seg002_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg002_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg002_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg003_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:44.160723+00:00",
+      "status": 200,
+      "sha256": "954e197844ba266b78533108d4590b22a510b2098acfb2eb1042c02ede6417d9",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg003_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg003_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg003_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:33.149243+00:00",
+      "status": 200,
+      "sha256": "33807f3749e7417937c03b94314f0bf51c2545b60ab399a46ded2797c3676119",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00005-seg003_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg003_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg003_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg004_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:45.906531+00:00",
+      "status": 200,
+      "sha256": "bc03f5b053ad225c5f25a1c6764f694536a0356a4e42f1bc999efb54ff4c78ae",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg004_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg004_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg004_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:37.834544+00:00",
+      "status": 200,
+      "sha256": "2cfada12f7be8cc11748511c51c42b136eec4a88bcb237944b09762cb8b5e3e5",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00005-seg004_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg004_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg004_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg005_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:47.547739+00:00",
+      "status": 200,
+      "sha256": "73f86fb613351ce6d23fd2fbaaafe9fdeadcc065c5aca3401600a904710640eb",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg005_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg005_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg005_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:42.874563+00:00",
+      "status": 200,
+      "sha256": "a8db54fcc19e629b8af3bdd2ad70ceca26ad3f8db82ac869622050db79a5878a",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00005-seg005_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg005_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg005_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg006_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:49.209606+00:00",
+      "status": 200,
+      "sha256": "b6e66830b055c8291a9daa0740cd13a4474b117cce32b592cadece2a7e55cfd0",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg006_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg006_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg006_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:48.083635+00:00",
+      "status": 200,
+      "sha256": "551697c8130121f435a95237a964a419a02defa9e95865a47045776036a92f9f",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00005-seg006_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg006_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg006_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg007_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:50.892866+00:00",
+      "status": 200,
+      "sha256": "ee323746697f1bf6c8606d93643625c8910d437253f89bc32c383837303a88f3",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg007_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg007_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg007_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:53.050389+00:00",
+      "status": 200,
+      "sha256": "f5c210c69e02b4bdb020cb62ff9359a04cbf3360edd63b09d3cd328f2d325ad8",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00005-seg007_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg007_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg007_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg008_mirimage_rate.fits",
+      "utc": "2026-12-15T19:45:52.528099+00:00",
+      "status": 200,
+      "sha256": "7928debcbb7aa95101c1e5f0f3f696cac6f35cd237afaa143e22f073b0201bca",
+      "size": 682560,
+      "productFilename": "jw08739001001_04103_00005-seg008_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg008_mirimage_rate.fits",
+      "obs_id": "jw08739001001_04103_00005-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739001001_04103_00005-seg008_mirimage_x1dints.fits",
+      "utc": "2026-12-15T19:57:58.375929+00:00",
+      "status": 200,
+      "sha256": "411bf2b89cf55fb8ebd027b9af8e4b89566215605206fcd353e6e33d85a56839",
+      "size": 66830400,
+      "productFilename": "jw08739001001_04103_00005-seg008_mirimage_x1dints.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739001001_04103_00005-seg008_mirimage_x1dints.fits",
+      "obs_id": "jw08739001001_04103_00005-seg008_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739002001_02101_00001-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:30.916030+00:00",
+      "status": 200,
+      "sha256": "d035ef3edd06e694b03e0d080a450692069b18828deff9b8316c37153153ffe5",
+      "size": 682560,
+      "productFilename": "jw08739002001_02101_00001-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739002001_02101_00001-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739002001_02101_00001-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739002001_02101_00002-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:32.502501+00:00",
+      "status": 200,
+      "sha256": "645a387974a81bfcc060104cf68f6bd99e95a064569d3a65f4311cb3d1d6b22c",
+      "size": 682560,
+      "productFilename": "jw08739002001_02101_00002-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739002001_02101_00002-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739002001_02101_00002-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739002001_02101_00003-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:34.212692+00:00",
+      "status": 200,
+      "sha256": "b75c7ddb97e143219ba334d28d44166c074d258c77aaf73ee5745c5bc314b4e4",
+      "size": 682560,
+      "productFilename": "jw08739002001_02101_00003-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739002001_02101_00003-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739002001_02101_00003-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739002001_02101_00004-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:35.824837+00:00",
+      "status": 200,
+      "sha256": "1ea7bac1614f75668faf98e8da4fec1f60cfb15e66adaf1026d4e1475f14512b",
+      "size": 682560,
+      "productFilename": "jw08739002001_02101_00004-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739002001_02101_00004-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739002001_02101_00004-seg001_mirimage"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw08739002001_02101_00005-seg001_mirimage_rate.fits",
+      "utc": "2026-12-15T19:44:37.512300+00:00",
+      "status": 200,
+      "sha256": "547d2b4dce976d80e2c07ebbc66017bd6bbfc06b185cb22621a599dccc247a86",
+      "size": 682560,
+      "productFilename": "jw08739002001_02101_00005-seg001_mirimage_rate.fits",
+      "dataRights": "PUBLIC",
+      "dataURI": "mast:JWST/product/jw08739002001_02101_00005-seg001_mirimage_rate.fits",
+      "obs_id": "jw08739002001_02101_00005-seg001_mirimage"
+    }
+  ],
+  "materials": [
+    {
+      "file": "corundum_928K_E_Zeidler_2013.ri",
+      "sha256": "a2b1c903eb8fc1331afa2a001069269da134799a0551a8f684d3be705d270eaf",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "corundum_928K_O_Zeidler_2013.ri",
+      "sha256": "40b6911c31d02f352703676381b963438a0dc32816f4416951a1aac780475d70",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_300K_X_Zeidler_2015.ri",
+      "sha256": "fba85be886b09a1faa4266b98503b6a57e4f361bb200cab891da22386b189853",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_300K_Y_Zeidler_2015.ri",
+      "sha256": "b56de1cd682bc7749ba959e57b54b63a7c7002ead3ba0616084b8661cfa1b11b",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_300K_Z_Zeidler_2015.ri",
+      "sha256": "d2ffdc28c349066af503698d1810c0cca8628cb41686c81c6d1c4f212d932cde",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_551K_X_Zeidler_2015.ri",
+      "sha256": "91d1699e6de9cf4272ce277994148877ef3555d3585076c083cb20bb08f0d4b7",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_551K_Y_Zeidler_2015.ri",
+      "sha256": "965b6456e95ea353b688425b4ece2f0b093776386b33dede78908b02627f4b6c",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_551K_Z_Zeidler_2015.ri",
+      "sha256": "a9f523f2f82c5afa756fdf0d004c4130bacd7556da70c6ad5e725fce1f55b3b4",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_738K_X_Zeidler_2015.ri",
+      "sha256": "7434b011b627385ee8e686e244468c37ab654193261c8e08276257aa86f3a8bf",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_738K_Y_Zeidler_2015.ri",
+      "sha256": "e062a374c6ba7fe87edae3c3f827923a46f3c81e37244e45bfdc39ebe25414ae",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_738K_Z_Zeidler_2015.ri",
+      "sha256": "908fdc091840b114f05d36d233d8de88e129a5334b8fea94b07ea49f0e71082c",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_928K_X_Zeidler_2015.ri",
+      "sha256": "15f97d3e839a761f1d692ffc6011b87ab4a8182bfca74b55fcdcf8e00702c0b7",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_928K_Y_Zeidler_2015.ri",
+      "sha256": "df22cc0a1820ce3db1ee081adfcd6c07722b6b76e450339b12be0ff2b4c91b09",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_928K_Z_Zeidler_2015.ri",
+      "sha256": "4a9f09204ff6bda5924ec7529ef078d29a482b93cc87346578141b0bc23f4ab3",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_X_Zeidler_2011.ri",
+      "sha256": "985d437fc0e17f084766ac753b77e80c01f91eb077c4a0855121f903282219e9",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_Y_Zeidler_2011.ri",
+      "sha256": "8f578dd17e8e6b100f8f1c53c82e227ef8c7704781f4f5061fcdf6ddda1c6685",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "olivine_low-Fe_Z_Zeidler_2011.ri",
+      "sha256": "a52c7390a4d752f1bffcdef9d33f947aa90ce960f122ebbe7ee255db60321876",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "ortho-enstatite_928K_X_Zeidler_2015.ri",
+      "sha256": "43a10a8ec5b590c3a14bd4329bb1275ff6e2521e46658b105c401fefb0a91598",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "ortho-enstatite_928K_Y_Zeidler_2015.ri",
+      "sha256": "7a3e1845a14bf9f61e85513a0bb0ef550b68b4180ad8d2a0b716e475ca23e0ab",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "ortho-enstatite_928K_Z_Zeidler_2015.ri",
+      "sha256": "d2cd6bc224bf69fa4d364f6f17fc3638836e93af09289c4f33e1d6f01e6fcb0a",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "quartz_928K_E_Zeidler_2013.ri",
+      "sha256": "ce9dd642e1963c625bcd2ca3b861ab30e4bdcd04a0b42e7b303f2fbb0c1d23a4",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "quartz_928K_O_Zeidler_2013.ri",
+      "sha256": "b9127ae0ef7835463b7cb3c88203ebde74b38a8919ea93ffa9365ee028c44d38",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "spinel_928K_Zeidler_2013.ri",
+      "sha256": "41bb4bc5f9c7c1d67321bdee4571ea80a5a7ecb56eec267c11ec8da967a7ecfe",
+      "source": {
+        "url": "https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip",
+        "utc": "2026-12-15T19:41:36.715908+00:00",
+        "status": 200,
+        "sha256": "09bc6c1ba3f1919d18f65d1a3eaeb41a979108ac8bd5adb6452fbe7358ea11de",
+        "size": 28373416
+      }
+    },
+    {
+      "file": "MgAl2O4.dat",
+      "sha256": "9818476eff1741856f18dade65f33dad7424a4e2f57413de1bf0357512434633",
+      "source": {
+        "url": "https://raw.githubusercontent.com/NewStrangeWorlds/LX-MIE/master/compilation/MgAl2O4.dat",
+        "utc": "2026-12-15T19:42:24.701848+00:00",
+        "status": 200,
+        "sha256": "9818476eff1741856f18dade65f33dad7424a4e2f57413de1bf0357512434633",
+        "size": 62019
+      }
+    },
+    {
+      "file": "MgO.dat",
+      "sha256": "b59ffd4d731daf82f77a095f03ba2a5142dfd38bda8dbe4f18e561c45c1b4a3c",
+      "source": {
+        "url": "https://raw.githubusercontent.com/NewStrangeWorlds/LX-MIE/master/compilation/MgO.dat",
+        "utc": "2026-12-15T19:42:24.701848+00:00",
+        "status": 200,
+        "sha256": "b59ffd4d731daf82f77a095f03ba2a5142dfd38bda8dbe4f18e561c45c1b4a3c",
+        "size": 18910
+      }
+    },
+    {
+      "file": "cor-c-Koike1995.lnk",
+      "sha256": "6f0c20757101cabed64e1b067228a72eea6fc24ec261f78f6d23e779077bddf9",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/cor-c-Koike1995.lnk",
+        "utc": "2026-12-15T19:41:40.546934+00:00",
+        "status": 200,
+        "sha256": "6f0c20757101cabed64e1b067228a72eea6fc24ec261f78f6d23e779077bddf9",
+        "size": 9917
+      }
+    },
+    {
+      "file": "fe-c-Henning1996.lnk",
+      "sha256": "9f499644116101a71a6e60296b63fd735929edfcb3390226932f990527569f33",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/fe-c-Henning1996.lnk",
+        "utc": "2026-12-15T19:41:40.741406+00:00",
+        "status": 200,
+        "sha256": "9f499644116101a71a6e60296b63fd735929edfcb3390226932f990527569f33",
+        "size": 4456
+      }
+    },
+    {
+      "file": "ol-c-mg00-x-Fabian2001.lnk",
+      "sha256": "7f78df13b70b8320c973ce8c8633ceb637da3381c27e033931ab5404d54640f7",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg00-x-Fabian2001.lnk",
+        "utc": "2026-12-15T19:42:24.709475+00:00",
+        "status": 200,
+        "sha256": "7f78df13b70b8320c973ce8c8633ceb637da3381c27e033931ab5404d54640f7",
+        "size": 296573
+      }
+    },
+    {
+      "file": "ol-c-mg00-y-Fabian2001.lnk",
+      "sha256": "a842c792c39fd10a99f6e0a01e03374f349e40a952139bfcc3a3e767cef94c79",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg00-y-Fabian2001.lnk",
+        "utc": "2026-12-15T19:42:25.470844+00:00",
+        "status": 200,
+        "sha256": "a842c792c39fd10a99f6e0a01e03374f349e40a952139bfcc3a3e767cef94c79",
+        "size": 296725
+      }
+    },
+    {
+      "file": "ol-c-mg00-z-Fabian2001.lnk",
+      "sha256": "ed78459eb582ac8bf96a94fdb494e0a2425114a46e7cb2401102dbc1b2cd9189",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg00-z-Fabian2001.lnk",
+        "utc": "2026-12-15T19:42:25.579608+00:00",
+        "status": 200,
+        "sha256": "ed78459eb582ac8bf96a94fdb494e0a2425114a46e7cb2401102dbc1b2cd9189",
+        "size": 296793
+      }
+    },
+    {
+      "file": "ol-c-mg100-x-Suto2006.lnk",
+      "sha256": "66b85ea19b1f361748e3d46589a9194f37c25bbca5bc4d5803efb8e1b8cbb6ad",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg100-x-Suto2006.lnk",
+        "utc": "2026-12-15T19:42:25.753835+00:00",
+        "status": 200,
+        "sha256": "66b85ea19b1f361748e3d46589a9194f37c25bbca5bc4d5803efb8e1b8cbb6ad",
+        "size": 507427
+      }
+    },
+    {
+      "file": "ol-c-mg100-y-Suto2006.lnk",
+      "sha256": "f77077cb461131916cf231e67bdb06bc2e052d4a5bbb447d5ed8808bd2978971",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg100-y-Suto2006.lnk",
+        "utc": "2026-12-15T19:42:26.114175+00:00",
+        "status": 200,
+        "sha256": "f77077cb461131916cf231e67bdb06bc2e052d4a5bbb447d5ed8808bd2978971",
+        "size": 507427
+      }
+    },
+    {
+      "file": "ol-c-mg100-z-Suto2006.lnk",
+      "sha256": "c591b587b88c2f2509ec983dfa61ed18a23538abecab0543cba5108fbfc5e78b",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg100-z-Suto2006.lnk",
+        "utc": "2026-12-15T19:42:26.380742+00:00",
+        "status": 200,
+        "sha256": "c591b587b88c2f2509ec983dfa61ed18a23538abecab0543cba5108fbfc5e78b",
+        "size": 487927
+      }
+    },
+    {
+      "file": "ol-c-mg95-x-Fabian2001.lnk",
+      "sha256": "82322879b9384ac447a0b5ce37913e0764673ee98db4a622b6e6e680553147c3",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg95-x-Fabian2001.lnk",
+        "utc": "2026-12-15T19:42:26.625760+00:00",
+        "status": 200,
+        "sha256": "82322879b9384ac447a0b5ce37913e0764673ee98db4a622b6e6e680553147c3",
+        "size": 154999
+      }
+    },
+    {
+      "file": "ol-c-mg95-y-Fabian2001.lnk",
+      "sha256": "d362c09e6f931127635ae9c855ecad17dc79b267728a428c50735f8d1a0d7c36",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg95-y-Fabian2001.lnk",
+        "utc": "2026-12-15T19:42:26.740064+00:00",
+        "status": 200,
+        "sha256": "d362c09e6f931127635ae9c855ecad17dc79b267728a428c50735f8d1a0d7c36",
+        "size": 155108
+      }
+    },
+    {
+      "file": "ol-c-mg95-z-Fabian2001.lnk",
+      "sha256": "ec36304f3f8437c0f3ab5d98060f212515016435cecfd12b51e219abb10d7f79",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/ol-c-mg95-z-Fabian2001.lnk",
+        "utc": "2026-12-15T19:42:27.371064+00:00",
+        "status": 200,
+        "sha256": "ec36304f3f8437c0f3ab5d98060f212515016435cecfd12b51e219abb10d7f79",
+        "size": 155240
+      }
+    },
+    {
+      "file": "ol-mg50-Dorschner1995.lnk",
+      "sha256": "bdba820bff67b200905647754bcda04ff8a3245eae5226cecedf0d028cc01bd5",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ol-mg50-Dorschner1995.lnk",
+        "utc": "2026-12-15T19:41:43.194322+00:00",
+        "status": 200,
+        "sha256": "bdba820bff67b200905647754bcda04ff8a3245eae5226cecedf0d028cc01bd5",
+        "size": 4396
+      }
+    },
+    {
+      "file": "pyr-c-mg96-x-Jaeger1998.lnk",
+      "sha256": "a37cfb97a885a947117e89f91cc41844482fdec545361cb12ba3c5a23bfcf748",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/pyr-c-mg96-x-Jaeger1998.lnk",
+        "utc": "2026-12-15T19:42:27.414750+00:00",
+        "status": 200,
+        "sha256": "a37cfb97a885a947117e89f91cc41844482fdec545361cb12ba3c5a23bfcf748",
+        "size": 22248
+      }
+    },
+    {
+      "file": "pyr-c-mg96-y-Jaeger1998.lnk",
+      "sha256": "66860fd144e7c7b61990ef87060dda429256167646ced56d1a0ea351f1e2318e",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/pyr-c-mg96-y-Jaeger1998.lnk",
+        "utc": "2026-12-15T19:42:27.475203+00:00",
+        "status": 200,
+        "sha256": "66860fd144e7c7b61990ef87060dda429256167646ced56d1a0ea351f1e2318e",
+        "size": 22759
+      }
+    },
+    {
+      "file": "pyr-c-mg96-z-Jaeger1998.lnk",
+      "sha256": "b55875cc9bff9f84708c0dfbfed83d30c435f1477d21612b7081d4d3a452da92",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/ad/pyr-c-mg96-z-Jaeger1998.lnk",
+        "utc": "2026-12-15T19:42:28.102359+00:00",
+        "status": 200,
+        "sha256": "b55875cc9bff9f84708c0dfbfed83d30c435f1477d21612b7081d4d3a452da92",
+        "size": 22730
+      }
+    },
+    {
+      "file": "pyr-mg100-Dorschner1995.lnk",
+      "sha256": "9f07f23cb0b233fd48210824c38afe031fd5ad84bd0b182b7fe290caa1fe0de8",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/pyr-mg100-Dorschner1995.lnk",
+        "utc": "2026-12-15T19:41:43.969500+00:00",
+        "status": 200,
+        "sha256": "9f07f23cb0b233fd48210824c38afe031fd5ad84bd0b182b7fe290caa1fe0de8",
+        "size": 4595
+      }
+    },
+    {
+      "file": "sic-Draine1993.lnk",
+      "sha256": "a3b21fa728dc4a2a94a87731491fc5f8b4d458a5a062c656e79b3874fa0d65a1",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/sic-Draine1993.lnk",
+        "utc": "2026-12-15T19:41:44.388975+00:00",
+        "status": 200,
+        "sha256": "a3b21fa728dc4a2a94a87731491fc5f8b4d458a5a062c656e79b3874fa0d65a1",
+        "size": 55580
+      }
+    },
+    {
+      "file": "sio2-Kitamura2007.lnk",
+      "sha256": "ae03754437ba68ffb99152dbbb6a3f305f6d9be7163187e7aab13aba372d3a43",
+      "source": {
+        "url": "https://raw.githubusercontent.com/cdominik/optool/master/lnk_data/sio2-Kitamura2007.lnk",
+        "utc": "2026-12-15T19:41:44.544839+00:00",
+        "status": 200,
+        "sha256": "ae03754437ba68ffb99152dbbb6a3f305f6d9be7163187e7aab13aba372d3a43",
+        "size": 46548
+      }
+    }
+  ]
+}

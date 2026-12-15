@@ -1,0 +1,173 @@
+{
+  "Talk": {
+    "url": "https://www.iastro.pt/research/conferences/exoplanets6/EXO6_Talk_Abst_ebook.pdf",
+    "utc": "2026-12-15T19:50:54.185529+00:00",
+    "status": 200,
+    "sha256": "7d94f0c909ef39aac01490593784bc1d6d2ee02e80884b04ee99288c3e92adc7",
+    "size": 1491021,
+    "pages": {
+      "119": {
+        "text_length": 1354,
+        "terms": [
+          "Marc Hon",
+          "Nick Tusay",
+          "Saul Rappaport",
+          "MIRI",
+          "LRS slitless",
+          "two transits",
+          "mid-infrared feature",
+          "grain sizes",
+          "phase-resolved",
+          "BD+05 4868",
+          "01/07"
+        ]
+      }
+    }
+  },
+  "cs23": {
+    "url": "https://coolstars23.github.io/docs/CS23_abstract_book.pdf",
+    "utc": "2026-12-15T19:50:15.450769+00:00",
+    "status": 200,
+    "sha256": "cd67ba69f92e57026a3e400a0e6b34e79d9d7182ae532d223e3e5c3377fc7570",
+    "size": 4949623,
+    "pages": {
+      "32": {
+        "text_length": 3864,
+        "terms": [
+          "Nick Tusay",
+          "BD+05 4868",
+          "C408"
+        ]
+      },
+      "33": {
+        "text_length": 3481,
+        "terms": [
+          "MIRI",
+          "2 transits",
+          "BD+05 4868",
+          "October 2025",
+          "extinction models",
+          "preliminary results",
+          "copi"
+        ]
+      }
+    }
+  },
+  "CV": {
+    "url": "https://tusay.github.io/images/CV.pdf",
+    "utc": "2026-12-15T19:50:54.186047+00:00",
+    "status": 200,
+    "sha256": "41405a2e0f16122cf146ac5a81e7547cdf0426314fb74f5b295008d2536e65cd",
+    "size": 278493,
+    "pages": {
+      "1": {
+        "text_length": 3242,
+        "terms": [
+          "Nick Tusay",
+          "MIRI",
+          "BD+05 4868",
+          "October 2025",
+          "8739"
+        ]
+      },
+      "4": {
+        "text_length": 3426,
+        "terms": [
+          "BD+05 4868",
+          "preliminary results",
+          "AASTCS: 11",
+          "Cool Stars 23",
+          "March 2026",
+          "June 2026",
+          "Tokyo",
+          "Porto"
+        ]
+      }
+    }
+  },
+  "stsci": {
+    "url": "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/8739/",
+    "utc": "2026-12-15T19:39:12.148905+00:00",
+    "status": 200,
+    "sha256": "bc2d1a473600e53c01de62a12ecb99a4d6cd5ca5fbad754e9f221a1bc788a14e",
+    "size": 24133,
+    "pages": {
+      "1": {
+        "text_length": 1597,
+        "terms": [
+          "Marc Teng Yen Hon",
+          "Nick Tusay",
+          "MIRI",
+          "LRS slitless",
+          "BD+05 4868",
+          "8739",
+          "CoPI"
+        ]
+      }
+    }
+  },
+  "2501.05431": {
+    "url": "https://arxiv.org/pdf/2501.05431",
+    "utc": "2026-12-15T19:39:46.069268+00:00",
+    "status": 200,
+    "sha256": "693cdc1b5462418152b015c5aaef78bfead64810ab8ae3293ecdbe9932d5f478",
+    "size": 10890872,
+    "term_count": {
+      "2700378125204437760": 1,
+      "2700378125203895808": 1,
+      "1.271869": 4,
+      "3556.2892": 1,
+      "4540": 2,
+      "radiation pressure": 4
+    }
+  },
+  "2612.17542": {
+    "url": "https://arxiv.org/pdf/2612.17542",
+    "utc": "2026-12-15T19:39:28.908955+00:00",
+    "status": 200,
+    "sha256": "a3007713977aafe5844843cfb2dbcd97b649a0ba1c87497f102670c5f0bd1ee1",
+    "size": 1612695,
+    "term_count": {
+      "2460556.2584": 1,
+      "minimum light": 8,
+      "conjunction": 7,
+      "one-hour": 1,
+      "NEID": 27
+    }
+  },
+  "pipeline": {
+    "url": "https://raw.githubusercontent.com/spacetelescope/jwst/3.0.0/jwst/extract_1d/extract.py",
+    "utc": "2026-12-15T19:41:39.443644+00:00",
+    "status": 200,
+    "sha256": "a480ad2124bcc86153a54ff69a5dafaee4d6565d6353b040969e46ecbec5fb1c",
+    "size": 91986,
+    "line_numbers": {
+      "1872": "spec.extraction_ystart = left_limit + 1",
+      "1873": "spec.extraction_ystop = right_limit + 1"
+    },
+    "reference_files": [
+      {
+        "url": "https://jwst-crds.stsci.edu/unchecked_get/references/jwst/jwst_miri_extract1d_0007.json",
+        "utc": "2026-12-15T19:40:18.370484+00:00",
+        "status": 200,
+        "sha256": "f948df03d9617abdf010c89553d922490a11c9f27326cdb86ee31472af66aec6",
+        "size": 859
+      },
+      {
+        "url": "https://jwst-crds.stsci.edu/unchecked_get/references/jwst/jwst_miri_specwcs_0015.fits",
+        "utc": "2026-12-15T19:40:18.648853+00:00",
+        "status": 200,
+        "sha256": "3623cc828da84437feadd689ffa693287e21f4c039a3770aa4bba245538931e3",
+        "size": 46080
+      }
+    ]
+  },
+  "cone": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cparallax%2Cphot_g_mean_mag%2Cbp_rp+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C326.862%2C6.606%2C0.004%29%29",
+    "utc": "2026-12-15T19:40:16.516563+00:00",
+    "status": 200,
+    "sha256": "b6a4cbea03f2bbcfdadf3dbe65887a42423e69cf77ccc2b4171bde550f02d9d6",
+    "size": 312,
+    "csv": "source_id,ra,dec,pmra,pmdec,parallax,phot_g_mean_mag,bp_rp\n2700378125203895808,326.862231104388,6.605604970329312,212.15830608849294,112.17318983830037,23.158462177101484,12.77062,\n2700378125204437760,326.8614323631098,6.605333267422793,205.59309162786917,106.35945551759173,22.93215989916676,9.843772,1.2889996\n"
+  }
+}

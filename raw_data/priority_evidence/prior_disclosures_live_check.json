@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "key": "exoplanets6_talk_abstract_book",
+      "url": "https://www.iastro.pt/research/conferences/exoplanets6/EXO6_Talk_Abst_ebook.pdf",
+      "page_checked": 119,
+      "http_status": 200,
+      "fetched_utc": "2026-12-15T20:48:39Z",
+      "size_bytes": 1491021,
+      "sha256": "7d94f0c909ef39aac01490593784bc1d6d2ee02e80884b04ee99288c3e92adc7",
+      "phrase_check": {
+        "BD+05 4868": true,
+        "MIRI LRS slitless": true,
+        "two transits": true,
+        "grain sizes": true
+      }
+    },
+    {
+      "key": "coolstars23_abstract_book",
+      "url": "https://coolstars23.github.io/docs/CS23_abstract_book.pdf",
+      "page_checked": 33,
+      "http_status": 200,
+      "fetched_utc": "2026-12-15T20:48:42Z",
+      "size_bytes": 4949623,
+      "sha256": "cd67ba69f92e57026a3e400a0e6b34e79d9d7182ae532d223e3e5c3377fc7570",
+      "phrase_check": {
+        "October 2025": true,
+        "2 transits": true,
+        "extinction models": true,
+        "preliminary results": true
+      }
+    },
+    {
+      "key": "tusay_cv",
+      "url": "https://tusay.github.io/images/CV.pdf",
+      "page_checked": 4,
+      "http_status": 200,
+      "fetched_utc": "2026-12-15T20:48:43Z",
+      "size_bytes": 278493,
+      "sha256": "41405a2e0f16122cf146ac5a81e7547cdf0426314fb74f5b295008d2536e65cd",
+      "phrase_check": {
+        "Cool Stars 23": true,
+        "BD+05 4868": true,
+        "AASTCS": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "queries": [
+    {
+      "url": "https://zenodo.org/api/records",
+      "params": {
+        "q": "\"BD+05 4868\"",
+        "size": 25
+      },
+      "utc": "2026-12-15T21:32:41Z",
+      "status": 200,
+      "uri": "https://zenodo.org/api/records?q=%22BD%2B05+4868%22&size=25",
+      "size": 37203,
+      "sha256": "3aea378811e7671505cfa8d2d5695434ff568938a66721e5af2c3f8f83b20efa",
+      "total": 6,
+      "records": [
+        {
+          "id": "19432183",
+          "title": "Ground-Based Spectroscopic Detection of Iron-Bearing Material in the Dust Tail of BD+05 4868 Ab",
+          "doi": "10.5281/zenodo.19432183",
+          "files": [
+            "19432183/Walker_2026_BD_05_4868_Ab v3.pdf"
+          ]
+        },
+        {
+          "id": "17876427",
+          "title": "PlanetEvap - One-click mass-loss calculator for disintegrating exoplanets",
+          "doi": "10.5281/zenodo.17876427",
+          "files": [
+            "17876427/eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7.zip"
+          ]
+        },
+        {
+          "id": "24282871",
+          "title": "Two Tails at BD+05 4868 Ab: Depth, Grain-Size and Rapid-Dispersal Budget",
+          "doi": "10.5281/zenodo.24282871",
+          "files": [
+            "24282871/compute.py",
+            "24282871/paper.pdf",
+            "24282871/results.json",
+            "24282871/paper.md"
+          ]
+        },
+        {
+          "id": "17459396",
+          "title": "BD+05 4868 Ab - Harmonic Phase Translation and Coherence Persistence in a Disintegrating Exoplanetary System  A Scientific Proposal within the CAT-12 Framework",
+          "doi": "10.5281/zenodo.17459396",
+          "files": [
+            "17459396/BD+05 4868 Ab - Harmonic Phase Translation and Coherence Persistence in a Disintegrating Exoplanetary System (3).pdf"
+          ]
+        },
+        {
+          "id": "24282895",
+          "title": "From Depth to Production: Optical-Depth and Dust-Mass Budget Across the Disintegrating Systems",
+          "doi": "10.5281/zenodo.24282895",
+          "files": [
+            "24282895/paper.md",
+            "24282895/paper.pdf",
+            "24282895/compute.py",
+            "24282895/results.json"
+          ]
+        },
+        {
+          "id": "23453127",
+          "title": "TIC 410355638: TESSCut photometry, depth-variability tests and localization (data and code)",
+          "doi": "10.5281/zenodo.23453127",
+          "files": [
+            "23453127/tic410355638_v1.zip"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://zenodo.org/api/records",
+      "params": {
+        "q": "\"466376085\"",
+        "size": 25
+      },
+      "utc": "2026-12-15T21:32:42Z",
+      "status": 200,
+      "uri": "https://zenodo.org/api/records?q=%22466376085%22&size=25",
+      "size": 441,
+      "sha256": "c15959d2f550a1cdc06915c3c4fe9b322818c7bf12ea0b1f9ba35da0b5d53d11",
+      "total": 0,
+      "records": []
+    },
+    {
+      "url": "https://zenodo.org/api/records",
+      "params": {
+        "q": "\"2700378125204437760\"",
+        "size": 25
+      },
+      "utc": "2026-12-15T21:32:43Z",
+      "status": 200,
+      "uri": "https://zenodo.org/api/records?q=%222700378125204437760%22&size=25",
+      "size": 451,
+      "sha256": "b72e79b26d8e7c2933797e8bd5a2b316eebfe181954e729d24c54a5665474029",
+      "total": 0,
+      "records": []
+    },
+    {
+      "url": "https://zenodo.org/api/records",
+      "params": {
+        "q": "\"326.861432\" AND \"6.605333\"",
+        "size": 25
+      },
+      "utc": "2026-12-15T21:32:43Z",
+      "status": 200,
+      "uri": "https://zenodo.org/api/records?q=%22326.861432%22+AND+%226.605333%22&size=25",
+      "size": 461,
+      "sha256": "361ad925596937727b83b2e9c8ea2dbf68638244843d47483268dbb87c11efde",
+      "total": 0,
+      "records": []
+    },
+    {
+      "url": "https://zenodo.org/api/records",
+      "params": {
+        "q": "\"disintegrating\" AND \"MIRI\" AND \"4868\"",
+        "size": 25
+      },
+      "utc": "2026-12-15T21:32:44Z",
+      "status": 200,
+      "uri": "https://zenodo.org/api/records?q=%22disintegrating%22+AND+%22MIRI%22+AND+%224868%22&size=25",
+      "size": 476,
+      "sha256": "360d0d4ac66c37ec6c9dc6c99ef860eecd89a315f9ede284208cdb42f5a8e8d4",
+      "total": 0,
+      "records": []
+    },
+    {
+      "url": "https://zenodo.org/api/records",
+      "params": {
+        "q": "\"GO 8739\"",
+        "size": 25
+      },
+      "utc": "2026-12-15T21:32:44Z",
+      "status": 200,
+      "uri": "https://zenodo.org/api/records?q=%22GO+8739%22&size=25",
+      "size": 439,
+      "sha256": "bd4d45102f0109d9c19c7367d8120fc2df0bf72066f34f5e7d3caf1c456f726d",
+      "total": 0,
+      "records": []
+    }
+  ],
+  "files": {
+    "19432183/Walker_2026_BD_05_4868_Ab v3.pdf": {
+      "url": "https://zenodo.org/api/records/19432183/files/Walker_2026_BD_05_4868_Ab%20v3.pdf/content",
+      "size": 852324,
+      "checksum": "md5:b2ea93075324b2e0a22702aab7735401"
+    },
+    "17876427/eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7.zip": {
+      "url": "https://zenodo.org/api/records/17876427/files/eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7.zip/content",
+      "size": 2240,
+      "checksum": "md5:a9b67bd810d496e2d79b87edbbaafa5c",
+      "fetch": {
+        "url": "https://zenodo.org/api/records/17876427/files/eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7.zip/content",
+        "params": null,
+        "utc": "2026-12-15T21:32:46Z",
+        "status": 200,
+        "uri": "https://zenodo.org/api/records/17876427/files/eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7.zip/content",
+        "size": 2240,
+        "sha256": "b42dc80a27ef5b29a76386c65f25c5821ff3fb655eb5a9ebd423bb26321b9ed0"
+      },
+      "archive_members": 2,
+      "member_examples": [
+        "eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7/",
+        "eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7/planetevap.py"
+      ],
+      "hit_count": 3,
+      "hits": [
+        [
+          "eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7/planetevap.py",
+          5
+        ],
+        [
+          "eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7/planetevap.py",
+          23
+        ],
+        [
+          "eddf1a783e7dbc0773285307e3ff9ad4-502d29da3e4637ae30ee692bce98863c33e103b7/planetevap.py",
+          70
+        ]
+      ]
+    },
+    "24282871/compute.py": {
+      "url": "https://zenodo.org/api/records/24282871/files/compute.py/content",
+      "size": 1332,
+      "checksum": "md5:7190e4fc893af25e5bb9e0d7e0b0e59a"
+    },
+    "24282871/paper.pdf": {
+      "url": "https://zenodo.org/api/records/24282871/files/paper.pdf/content",
+      "size": 14034,
+      "checksum": "md5:cfd1dc2184c82e73396ebf21ffa0dff9"
+    },
+    "24282871/results.json": {
+      "url": "https://zenodo.org/api/records/24282871/files/results.json/content",
+      "size": 1223,
+      "checksum": "md5:f7aad331eb741fce74bfe194c1ff5357"
+    },
+    "24282871/paper.md": {
+      "url": "https://zenodo.org/api/records/24282871/files/paper.md/content",
+      "size": 25275,
+      "checksum": "md5:3c4912a744405964f800ef1497cfc254"
+    },
+    "17459396/BD+05 4868 Ab - Harmonic Phase Translation and Coherence Persistence in a Disintegrating Exoplanetary System (3).pdf": {
+      "url": "https://zenodo.org/api/records/17459396/files/BD+05%204868%20Ab%20%E2%80%94%20Harmonic%20Phase%20Translation%20and%20Coherence%20Persistence%20in%20a%20Disintegrating%20Exoplanetary%20System%20(3).pdf/content",
+      "size": 8713146,
+      "checksum": "md5:3aaf44707808e63be1953362d459e455"
+    },
+    "24282895/paper.md": {
+      "url": "https://zenodo.org/api/records/24282895/files/paper.md/content",
+      "size": 26485,
+      "checksum": "md5:cf486b1ba226a7f4c08f5381a1bff4a2"
+    },
+    "24282895/paper.pdf": {
+      "url": "https://zenodo.org/api/records/24282895/files/paper.pdf/content",
+      "size": 14612,
+      "checksum": "md5:6171b04fb5c1e27f7560437e84f6eb92"
+    },
+    "24282895/compute.py": {
+      "url": "https://zenodo.org/api/records/24282895/files/compute.py/content",
+      "size": 1520,
+      "checksum": "md5:69328454e073ea5533779cfd927fab64"
+    },
+    "24282895/results.json": {
+      "url": "https://zenodo.org/api/records/24282895/files/results.json/content",
+      "size": 1353,
+      "checksum": "md5:e87ecbe801d48b94b213fad3d8cf43b2"
+    },
+    "23453127/tic410355638_v1.zip": {
+      "url": "https://zenodo.org/api/records/23453127/files/tic410355638_v1.zip/content",
+      "size": 223362549,
+      "checksum": "md5:8bbd4c6a2dce935679365a0cf53ec972",
+      "fetch": {
+        "url": "https://zenodo.org/api/records/23453127/files/tic410355638_v1.zip/content",
+        "params": null,
+        "utc": "2026-12-15T21:32:46Z",
+        "status": 200,
+        "uri": "https://zenodo.org/api/records/23453127/files/tic410355638_v1.zip/content",
+        "size": 223362549,
+        "sha256": "d881b77171c867b839d3588be0daa2a8bb8733d437676e1e4791be7f340f4a03"
+      },
+      "archive_members": 107,
+      "member_examples": [
+        "tic410355638_v1/",
+        "tic410355638_v1/note/",
+        "tic410355638_v1/note/pixinj.py",
+        "tic410355638_v1/note/make_figure.py",
+        "tic410355638_v1/note/pixlc.py",
+        "tic410355638_v1/note/pixinj_lc.py",
+        "tic410355638_v1/cmp/",
+        "tic410355638_v1/cmp/bd05/",
+        "tic410355638_v1/cmp/bd05/466376085_s0055_15px.npz",
+        "tic410355638_v1/cmp/bd05/466376085_s0082_15px.npz",
+        "tic410355638_v1/cmp/pixlc_any.py",
+        "tic410355638_v1/cmp/w43/"
+      ],
+      "hit_count": 25,
+      "hits": [
+        [
+          "tic410355638_v1/note/make_figure.py",
+          2
+        ],
+        [
+          "tic410355638_v1/note/make_figure.py",
+          71
+        ],
+        [
+          "tic410355638_v1/cmp/bd05/466376085_s0055_15px.npz",
+          "filename"
+        ],
+        [
+          "tic410355638_v1/cmp/bd05/466376085_s0082_15px.npz",
+          "filename"
+        ],
+        [
+          "tic410355638_v1/loc/tail.py",
+          8
+        ],
+        [
+          "tic410355638_v1/loc/tail.py",
+          52
+        ],
+        [
+          "tic410355638_v1/loc/checks.py",
+          63
+        ],
+        [
+          "tic410355638_v1/loc/checks.py",
+          66
+        ],
+        [
+          "tic410355638_v1/loc/checks.py",
+          109
+        ],
+        [
+          "tic410355638_v1/loc/checks.py",
+          110
+        ],
+        [
+          "tic410355638_v1/loc/checks.py",
+          119
+        ],
+        [
+          "tic410355638_v1/loc/checks.py",
+          140
+        ],
+        [
+          "tic410355638_v1/README.md",
+          15
+        ],
+        [
+          "tic410355638_v1/README.md",
+          80
+        ],
+        [
+          "tic410355638_v1/README.md",
+          86
+        ],
+        [
+          "tic410355638_v1/README.md",
+          94
+        ],
+        [
+          "tic410355638_v1/results/BD+05_4868Ab_pix_vargate.csv",
+          "filename"
+        ],
+        [
+          "tic410355638_v1/results/vargate_bd05.txt",
+          1
+        ],
+        [
+          "tic410355638_v1/results/vargate_bd05.txt",
+          8
+        ],
+        [
+          "tic410355638_v1/results/BD+05_4868Ab_pix_vargate.json",
+          "filename"
+        ],
+        [
+          "tic410355638_v1/results/BD+05_4868Ab_pix_vargate.json",
+          2
+        ],
+        [
+          "tic410355638_v1/results/checks.txt",
+          10
+        ],
+        [
+          "tic410355638_v1/results/checks.txt",
+          24
+        ],
+        [
+          "tic410355638_v1/results/checks.txt",
+          32
+        ],
+        [
+          "tic410355638_v1/results/tail.txt",
+          37
+        ]
+      ]
+    }
+  }
+}

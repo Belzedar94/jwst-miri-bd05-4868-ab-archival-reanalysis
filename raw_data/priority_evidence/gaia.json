@@ -1,0 +1,15 @@
+{
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,parallax,phot_g_mean_mag,bp_rp FROM gaiadr3.gaia_source WHERE source_id IN (2700378125204437760,2700378125203895808)"
+  },
+  "utc": "2026-12-15T21:32:12Z",
+  "status": 200,
+  "uri": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cparallax%2Cphot_g_mean_mag%2Cbp_rp+FROM+gaiadr3.gaia_source+WHERE+source_id+IN+%282700378125204437760%2C2700378125203895808%29",
+  "size": 312,
+  "sha256": "212c7a7581b81bcfe056caeada3c9f9a6ae37465a3d9a1e15dbc664c27b0dcdb",
+  "csv": "source_id,ra,dec,pmra,pmdec,parallax,phot_g_mean_mag,bp_rp\n2700378125204437760,326.8614323631098,6.605333267422793,205.59309162786917,106.35945551759173,22.93215989916676,9.843772,1.2889996\n2700378125203895808,326.862231104388,6.605604970329312,212.15830608849294,112.17318983830037,23.158462177101484,12.77062,\n"
+}

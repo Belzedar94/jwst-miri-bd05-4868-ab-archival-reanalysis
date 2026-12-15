@@ -1,0 +1,67 @@
+{
+  "url": "https://mtyhon.github.io/files/Academic_CV.pdf",
+  "params": null,
+  "utc": "2026-12-15T21:34:40Z",
+  "status": 200,
+  "uri": "https://mtyhon.github.io/files/Academic_CV.pdf",
+  "size": 75055,
+  "sha256": "8e55437ba8123dcc470ff63a0d024e7f887b22701220281a89d2f19f160113cf",
+  "pages": [
+    {
+      "page": 1,
+      "n": 1478,
+      "tokens": {
+        "Marc Hon": 0,
+        "Nick Tusay": 0,
+        "MIRI": 0,
+        "4868": 0,
+        "8739": 0,
+        "AASTCS": 0,
+        "JWST": 0,
+        "Exoplanets 6": 0
+      }
+    },
+    {
+      "page": 2,
+      "n": 1892,
+      "tokens": {
+        "Marc Hon": 0,
+        "Nick Tusay": 0,
+        "MIRI": 0,
+        "4868": 0,
+        "8739": 0,
+        "AASTCS": 0,
+        "JWST": 0,
+        "Exoplanets 6": 0
+      }
+    },
+    {
+      "page": 3,
+      "n": 1683,
+      "tokens": {
+        "Marc Hon": 0,
+        "Nick Tusay": 0,
+        "MIRI": 0,
+        "4868": 0,
+        "8739": 0,
+        "AASTCS": 0,
+        "JWST": 0,
+        "Exoplanets 6": 0
+      }
+    },
+    {
+      "page": 4,
+      "n": 812,
+      "tokens": {
+        "Marc Hon": 0,
+        "Nick Tusay": 0,
+        "MIRI": 0,
+        "4868": 0,
+        "8739": 0,
+        "AASTCS": 0,
+        "JWST": 0,
+        "Exoplanets 6": 0
+      }
+    }
+  ]
+}

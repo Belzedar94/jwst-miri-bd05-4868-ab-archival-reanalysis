@@ -1,0 +1,15 @@
+{
+  "url": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+  "params": {
+    "request": "doQuery",
+    "lang": "adql",
+    "format": "csv",
+    "query": "SELECT i.id,b.main_id,b.ra,b.dec,b.otype FROM ident i JOIN basic b ON i.oidref=b.oid WHERE i.id IN ('Gaia DR3 2700378125204437760','Gaia DR3 2700378125203895808','TIC 466376085','BD+05 4868')"
+  },
+  "utc": "2026-12-15T21:34:39Z",
+  "status": 200,
+  "uri": "https://simbad.harvard.edu/simbad/sim-tap/sync",
+  "size": 338,
+  "sha256": "a6ea70a28073ff9fd68482d497dd38b1ade0c718d211bdabb81c88da609ecb82",
+  "csv": "id,main_id,ra,dec,otype\n\"BD+05  4868\",\"BD+05  4868\",326.86051251974993,6.604860562389999,\"PM*\"\n\"Gaia DR3 2700378125203895808\",\"BD+05  4868B\",326.86128187811,6.60510642192,\"PM*\"\n\"Gaia DR3 2700378125204437760\",\"BD+05  4868\",326.86051251974993,6.604860562389999,\"PM*\"\n\"TIC 466376085\",\"BD+05  4868\",326.86051251974993,6.604860562389999,\"PM*\"\n"
+}

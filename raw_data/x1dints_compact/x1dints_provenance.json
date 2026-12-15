@@ -1,0 +1,444 @@
+{
+  "description": "Channel-collapsed per-integration flux table derived from the 40 public per-segment X1DINTS products of JWST GO 8739 obs 001",
+  "channels_um": [
+    [
+      5.0,
+      5.25
+    ],
+    [
+      5.25,
+      5.5
+    ],
+    [
+      5.5,
+      5.75
+    ],
+    [
+      5.75,
+      6.0
+    ],
+    [
+      6.0,
+      6.25
+    ],
+    [
+      6.25,
+      6.5
+    ],
+    [
+      6.5,
+      6.75
+    ],
+    [
+      6.75,
+      7.0
+    ],
+    [
+      7.0,
+      7.25
+    ],
+    [
+      7.25,
+      7.5
+    ],
+    [
+      7.5,
+      7.75
+    ],
+    [
+      7.75,
+      8.0
+    ],
+    [
+      8.0,
+      8.25
+    ],
+    [
+      8.25,
+      8.5
+    ],
+    [
+      8.5,
+      8.75
+    ],
+    [
+      8.75,
+      9.0
+    ],
+    [
+      9.0,
+      9.25
+    ],
+    [
+      9.25,
+      9.5
+    ],
+    [
+      9.5,
+      9.75
+    ],
+    [
+      9.75,
+      10.0
+    ],
+    [
+      10.0,
+      10.25
+    ],
+    [
+      10.25,
+      10.5
+    ],
+    [
+      10.5,
+      10.75
+    ],
+    [
+      10.75,
+      11.0
+    ],
+    [
+      11.0,
+      11.25
+    ],
+    [
+      11.25,
+      11.5
+    ],
+    [
+      11.5,
+      11.75
+    ],
+    [
+      11.75,
+      12.3
+    ],
+    [
+      12.3,
+      12.65
+    ],
+    [
+      11.75,
+      12.0
+    ]
+  ],
+  "channel_note": "Channels 0..28 are the spectral channels; channel 29 is the 11.75-12.00 um band used to complete the 8-12 um eclipse band",
+  "extract1d_extrystr_extrystp_one_based": [
+    8,
+    395
+  ],
+  "zero_based_detector_rows_of_wavelength_array": [
+    7,
+    394
+  ],
+  "max_wavelength_drift_between_segments_um": 2.002716064453125e-05,
+  "channel_membership_identical_across_segments": true,
+  "collapse": "rows with DQ bit0 clear and finite in >97% of integrations; 8 x MAD outlier mask on segment-normalized rows; row-median-weighted mean times summed row medians",
+  "segment0_header_keywords": {
+    "EXTRACT1D.EXTRXSTR": 31,
+    "EXTRACT1D.EXTRXSTP": 42,
+    "EXTRACT1D.EXTRYSTR": 8,
+    "EXTRACT1D.EXTRYSTP": 395,
+    "EXTRACT1D.SRCTYPE": "POINT",
+    "PRIMARY.CAL_VER": "3.0.0",
+    "PRIMARY.CRDS_CTX": "jwst_1584.pmap",
+    "PRIMARY.R_EXTR1D": "crds://jwst_miri_extract1d_0007.json",
+    "PRIMARY.R_SPCWCS": "crds://jwst_miri_specwcs_0015.fits",
+    "PRIMARY.S_EXTR1D": "COMPLETE",
+    "PRIMARY.S_BKDSUB": "SKIPPED",
+    "PRIMARY.SUBARRAY": "SLITLESSPRISM",
+    "PRIMARY.SUBSTRT1": 1,
+    "PRIMARY.SUBSTRT2": 529,
+    "PRIMARY.SUBSIZE1": 72,
+    "PRIMARY.SUBSIZE2": 416,
+    "PRIMARY.TARGNAME": "BD+05 4868",
+    "PRIMARY.TARG_RA": 326.8619943667078,
+    "PRIMARY.TARG_DEC": 6.605622074334224,
+    "PRIMARY.PROGRAM": "08739",
+    "PRIMARY.OBSERVTN": "001",
+    "PRIMARY.NGROUPS": 16,
+    "PRIMARY.READPATT": "FASTR1"
+  },
+  "sources": [
+    {
+      "segment_index": 0,
+      "file": "jw08739001001_04103_00001-seg001_mirimage_x1dints.fits",
+      "sha256": "ccc3e5d80f62b24faa406bbeef038d5319d110ea8625e9ce868a861744e76e7a",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 1,
+      "file": "jw08739001001_04103_00001-seg002_mirimage_x1dints.fits",
+      "sha256": "2d48f3e2e63cba8ab9aa869139a968600486c7bd5ebe6f4ca845f6c5369bedaa",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 2,
+      "file": "jw08739001001_04103_00001-seg003_mirimage_x1dints.fits",
+      "sha256": "ef206fe7b41c6c5d4b4984d444b29caca53d0b03d7b72acded10fafcba132078",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 3,
+      "file": "jw08739001001_04103_00001-seg004_mirimage_x1dints.fits",
+      "sha256": "bd44f6ffa083089469eea59ebd9881799957d500e769b31fe477c40cb929494c",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 4,
+      "file": "jw08739001001_04103_00001-seg005_mirimage_x1dints.fits",
+      "sha256": "f7932f536a555cdcc3eb9486e04bcdbcaa76be30ed0451134fee0a19e74a522d",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 5,
+      "file": "jw08739001001_04103_00001-seg006_mirimage_x1dints.fits",
+      "sha256": "45d9cdbd3a40f64a3be6f7aebe1ee783fcb0bfbb77eb8a008cf2fd2cb38730ca",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 6,
+      "file": "jw08739001001_04103_00001-seg007_mirimage_x1dints.fits",
+      "sha256": "fc17dca8b07b50bb1191ebedde28cd1879e3e98f7adc5c75b56d705151ce4d45",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 7,
+      "file": "jw08739001001_04103_00001-seg008_mirimage_x1dints.fits",
+      "sha256": "db13efd1188a0d29efcde51bda06414369998ba9851dc6dd895698157b43cefa",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 8,
+      "file": "jw08739001001_04103_00002-seg001_mirimage_x1dints.fits",
+      "sha256": "c8c9c2aebcaccaec3f23059bd8f4ee95d38d0796e121a428e40e239cc99b2d50",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 9,
+      "file": "jw08739001001_04103_00002-seg002_mirimage_x1dints.fits",
+      "sha256": "3e4c5567b45794de38644870da5deea23419b7e9681a7096099491f3d850e0a9",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 10,
+      "file": "jw08739001001_04103_00002-seg003_mirimage_x1dints.fits",
+      "sha256": "adb2e6a954a87617106557a905245710a16334200a6effc64601abad3b2b9682",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 11,
+      "file": "jw08739001001_04103_00002-seg004_mirimage_x1dints.fits",
+      "sha256": "f14607438c6be72d7097188fc66dc174ba3cd6c732dabbe77f46983abcb8fcc3",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 12,
+      "file": "jw08739001001_04103_00002-seg005_mirimage_x1dints.fits",
+      "sha256": "c7a8b683fef748500015f67efb07beb95eafce89c22fb23c7f10c964d2e20703",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 13,
+      "file": "jw08739001001_04103_00002-seg006_mirimage_x1dints.fits",
+      "sha256": "1be7987cf49d7a93fa2ef8b4dc8e6cc5b216d39f8ac835793b001dc8fa2b50a1",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 14,
+      "file": "jw08739001001_04103_00002-seg007_mirimage_x1dints.fits",
+      "sha256": "f1cd15c032e5bd2482f68861c6a955863b08dcea308e3c3b06bb0a93869df21b",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 15,
+      "file": "jw08739001001_04103_00002-seg008_mirimage_x1dints.fits",
+      "sha256": "037b3812d50a670c6141f9f639cd65593b04bc315f5733d3e4ee9ab0f59211d9",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 16,
+      "file": "jw08739001001_04103_00003-seg001_mirimage_x1dints.fits",
+      "sha256": "fe88155d86f0ec4ff0273fd5f5fd6a15ee2eed6f05b4573b8103f322553a7b99",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 17,
+      "file": "jw08739001001_04103_00003-seg002_mirimage_x1dints.fits",
+      "sha256": "312e2022dfbd6f5d1845c1a5097b763c706ed44d5b3e4f672c03ea6f18b9e476",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 18,
+      "file": "jw08739001001_04103_00003-seg003_mirimage_x1dints.fits",
+      "sha256": "8ed09a588c71eed60462c6f09df6a6adaf6cafd92b16cc29bf7c98bfe376bf0c",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 19,
+      "file": "jw08739001001_04103_00003-seg004_mirimage_x1dints.fits",
+      "sha256": "ff9129d40b2344013d1fe1ae445be359d12dd137579236561a252997872a608b",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 20,
+      "file": "jw08739001001_04103_00003-seg005_mirimage_x1dints.fits",
+      "sha256": "0c6b0c54c0bdd7adfeaa9f2093f0cd0da87b55eda47619241d6e42dc1816da33",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 21,
+      "file": "jw08739001001_04103_00003-seg006_mirimage_x1dints.fits",
+      "sha256": "bbc882f0e5bb138f49928184cd94f846380d505f5a2db6453ff2a64f9efb6499",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 22,
+      "file": "jw08739001001_04103_00003-seg007_mirimage_x1dints.fits",
+      "sha256": "148e70458ab503e513aa2bdd7f069200353032781dc673534771473e10647115",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 23,
+      "file": "jw08739001001_04103_00003-seg008_mirimage_x1dints.fits",
+      "sha256": "f52595f5844485e27e946689e48c4e508d34fac01cc59bed1e9b136ffc4bd10a",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 24,
+      "file": "jw08739001001_04103_00004-seg001_mirimage_x1dints.fits",
+      "sha256": "f332043c9f97d42c141e1b9b81c09dcc7ec5c33a5383bd9d8f34dd6e34dad145",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 25,
+      "file": "jw08739001001_04103_00004-seg002_mirimage_x1dints.fits",
+      "sha256": "22125dfd6bcb089efd167dcdc86ace2abfd3e0afe2405048e6251465e17cefe8",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 26,
+      "file": "jw08739001001_04103_00004-seg003_mirimage_x1dints.fits",
+      "sha256": "4f93515a7bceabda3f651f219e190b14f6acdf74d0894e0920e9368ac1fbc407",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 27,
+      "file": "jw08739001001_04103_00004-seg004_mirimage_x1dints.fits",
+      "sha256": "37009297299c6718338f8dc65cee931338149cbcea61efd9437b9fe2c942c151",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 28,
+      "file": "jw08739001001_04103_00004-seg005_mirimage_x1dints.fits",
+      "sha256": "7ccc388563fbef1f2ed5b1dcc0c0028df15407ac7e5b6b878c16064b4217d283",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 29,
+      "file": "jw08739001001_04103_00004-seg006_mirimage_x1dints.fits",
+      "sha256": "4297f0fb378d4732db149996a0f4ce22137b9d2b6c21635be096245632974ca6",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 30,
+      "file": "jw08739001001_04103_00004-seg007_mirimage_x1dints.fits",
+      "sha256": "33ec07e6581bdf11ce7fd6606bdfaf1c3a20fe0dee3c17995cb39f43af3bf591",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 31,
+      "file": "jw08739001001_04103_00004-seg008_mirimage_x1dints.fits",
+      "sha256": "4f6fe8269ed418efe52f4d2af4ea977d0b36d992bf7e05b5c522d68bf9999d5b",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 32,
+      "file": "jw08739001001_04103_00005-seg001_mirimage_x1dints.fits",
+      "sha256": "9d87fdd851f50c5e4f331af2e98d4336d9c1dd86f8d41019b714585fa9fc5ca5",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 33,
+      "file": "jw08739001001_04103_00005-seg002_mirimage_x1dints.fits",
+      "sha256": "bde2a9ba851c92bc3331b360228351c53514eaba6f973c25b4801ba8d1decf39",
+      "n_integrations": 1225,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 34,
+      "file": "jw08739001001_04103_00005-seg003_mirimage_x1dints.fits",
+      "sha256": "33807f3749e7417937c03b94314f0bf51c2545b60ab399a46ded2797c3676119",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 35,
+      "file": "jw08739001001_04103_00005-seg004_mirimage_x1dints.fits",
+      "sha256": "2cfada12f7be8cc11748511c51c42b136eec4a88bcb237944b09762cb8b5e3e5",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 36,
+      "file": "jw08739001001_04103_00005-seg005_mirimage_x1dints.fits",
+      "sha256": "a8db54fcc19e629b8af3bdd2ad70ceca26ad3f8db82ac869622050db79a5878a",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 37,
+      "file": "jw08739001001_04103_00005-seg006_mirimage_x1dints.fits",
+      "sha256": "551697c8130121f435a95237a964a419a02defa9e95865a47045776036a92f9f",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 38,
+      "file": "jw08739001001_04103_00005-seg007_mirimage_x1dints.fits",
+      "sha256": "f5c210c69e02b4bdb020cb62ff9359a04cbf3360edd63b09d3cd328f2d325ad8",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    },
+    {
+      "segment_index": 39,
+      "file": "jw08739001001_04103_00005-seg008_mirimage_x1dints.fits",
+      "sha256": "411bf2b89cf55fb8ebd027b9af8e4b89566215605206fcd353e6e33d85a56839",
+      "n_integrations": 1220,
+      "n_good_rows": 383
+    }
+  ]
+}

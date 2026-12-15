@@ -1,0 +1,15 @@
+{
+  "url": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
+  "params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT i.id,b.main_id,b.ra,b.dec,b.otype FROM ident i JOIN basic b ON i.oidref=b.oid WHERE i.id IN ('Gaia DR3 2700378125204437760','Gaia DR3 2700378125203895808','TIC 466376085','BD+05 4868')"
+  },
+  "utc": "2026-12-15T21:32:23Z",
+  "status": 404,
+  "uri": "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+i.id%2Cb.main_id%2Cb.ra%2Cb.dec%2Cb.otype+FROM+ident+i+JOIN+basic+b+ON+i.oidref%3Db.oid+WHERE+i.id+IN+%28%27Gaia+DR3+2700378125204437760%27%2C%27Gaia+DR3+2700378125203895808%27%2C%27TIC+466376085%27%2C%27BD%2B05+4868%27%29",
+  "size": 4245,
+  "sha256": "10b6025426e910d150fa54bee993054e3198ce86a769bc77f7b692d68ce002a1",
+  "diagnostic": "<!doctype html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <meta na"
+}

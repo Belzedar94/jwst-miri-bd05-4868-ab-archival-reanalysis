@@ -1,0 +1,153 @@
+[
+  {
+    "url": "https://mtyhon.github.io/cv/",
+    "params": null,
+    "utc": "2026-12-15T21:32:27Z",
+    "status": 200,
+    "uri": "https://mtyhon.github.io/cv/",
+    "size": 15160,
+    "sha256": "3faf7a83d2bc140773e4bf970ef505592f281ba5f8515cfca86d02abef0c47b1",
+    "tokens": {
+      "Marc Hon": 5,
+      "Nick Tusay": 0,
+      "MIRI": 0,
+      "4868": 0,
+      "8739": 0,
+      "AASTCS": 0,
+      "JWST": 0
+    },
+    "contexts": [],
+    "CV_links": [
+      "https://mtyhon.github.io/files/Academic_CV.pdf"
+    ]
+  },
+  {
+    "url": "https://mtyhon.github.io/projects/",
+    "params": null,
+    "utc": "2026-12-15T21:32:28Z",
+    "status": 200,
+    "uri": "https://mtyhon.github.io/projects/",
+    "size": 21364,
+    "sha256": "fbe62a0d77bbbd662dbb396b43d9939f04a0f7b918cf9126c6251e23bf86f330",
+    "tokens": {
+      "Marc Hon": 5,
+      "Nick Tusay": 0,
+      "MIRI": 0,
+      "4868": 2,
+      "8739": 0,
+      "AASTCS": 0,
+      "JWST": 0
+    },
+    "contexts": [
+      "Github Google Scholar ORCID Research Projects Introducing BD+ 05 4868 Ab, the nearest disintegrating planet Illustration of the d",
+      "egrating planet Illustration of the disintegrating planet BD+ 05 4868 Ab as it orbits its host star. The planet's disintegration "
+    ],
+    "CV_links": [
+      "https://mtyhon.github.io/files/Academic_CV.pdf"
+    ]
+  },
+  {
+    "url": "https://tusay.github.io/",
+    "params": null,
+    "utc": "2026-12-15T21:32:28Z",
+    "status": 200,
+    "uri": "https://tusay.github.io/",
+    "size": 29792,
+    "sha256": "d0b8f748e55facbfe8ef64fbea52a7e9c7a70421c5bb718b2e0cef83b8d9961e",
+    "tokens": {
+      "Marc Hon": 1,
+      "Nick Tusay": 1,
+      "MIRI": 4,
+      "4868": 2,
+      "8739": 0,
+      "AASTCS": 0,
+      "JWST": 6
+    },
+    "contexts": [
+      "personal research on disintegrating exoplanets, K2-22b and BD+05 4868 Ab, and high-resolution spectroscopy of ultra-hot jupiters,",
+      "ward model of the system during our ESPRESSO observations. BD+05 4868 Ab: The Brightest Disintegrating Exoplanet with JWST Cycle "
+    ],
+    "CV_links": [
+      "images/CV.pdf"
+    ]
+  },
+  {
+    "url": "https://ipsmeeting.org/plenaries.html",
+    "params": null,
+    "utc": "2026-12-15T21:32:29Z",
+    "status": 200,
+    "uri": "https://ipsmeeting.org/plenaries.html",
+    "size": 18576,
+    "sha256": "b30ff90741bf2f87004013f02ad569175e6c01e8079e7bd8e9301670df8617b9",
+    "tokens": {
+      "Marc Hon": 1,
+      "Nick Tusay": 0,
+      "MIRI": 0,
+      "4868": 1,
+      "8739": 0,
+      "AASTCS": 0,
+      "JWST": 0
+    },
+    "contexts": [
+      "day, 29 Sept, 9:45 am, venue: Lecture Theatre 2 The planet BD+05 4868Ab is a world that is dying in a spectacular manner: by disi"
+    ],
+    "CV_links": []
+  },
+  {
+    "url": "https://www.iastro.pt/research/conferences/exoplanets6/index.html?opt=programme",
+    "params": null,
+    "utc": "2026-12-15T21:32:30Z",
+    "status": 200,
+    "uri": "https://www.iastro.pt/research/conferences/exoplanets6/index.html?opt=programme",
+    "size": 64345,
+    "sha256": "c0e9f077be1ef72e97814ed30165cdd6b1af91fbbcf5104a4f8e2982393b67c2",
+    "tokens": {
+      "Marc Hon": 1,
+      "Nick Tusay": 0,
+      "MIRI": 3,
+      "4868": 2,
+      "8739": 0,
+      "AASTCS": 0,
+      "JWST": 37
+    },
+    "contexts": [
+      "tellar Obliquity Measurement for the Disintegrating Planet BD+05 4868 Ab Steven Giacalone 12:00 - 14:00 LUNCH Chairperson - Susan",
+      "JWST’s First Look at the Disintegrating Terrestrial Planet BD+05 4868Ab Marc Hon 10:15 - 10:30 Magnetic radio emission from the β"
+    ],
+    "CV_links": []
+  },
+  {
+    "url": "https://coolstars23.github.io/program.html",
+    "params": null,
+    "utc": "2026-12-15T21:32:31Z",
+    "status": 200,
+    "uri": "https://coolstars23.github.io/program.html",
+    "size": 129662,
+    "sha256": "3d26661705d7922dfef6cab7709bb9128d739ab1b988d3de69fc34be630f08c6",
+    "tokens": {
+      "Marc Hon": 1,
+      "Nick Tusay": 2,
+      "MIRI": 1,
+      "4868": 3,
+      "8739": 0,
+      "AASTCS": 0,
+      "JWST": 20
+    },
+    "contexts": [
+      "ST Observations of the Brightest Disintegrating Exoplanet, BD+05 4868 Ab science theme: Cool Stars with Protoplanetary Disks and ",
+      "o space that can be studied with transmission spectroscopy.BD+05 4868 Ab is the latest of these objects to be discovered, and the",
+      " Program in October 2025, we observed a fullphase curve of BD+05 4868 Ab, including 2 transits of the central core where the plan"
+    ],
+    "CV_links": []
+  },
+  {
+    "url": "https://aas.org/meetings/exoplanet_atmospheres",
+    "params": null,
+    "utc": "2026-12-15T21:32:31Z",
+    "status": 403,
+    "uri": "https://aas.org/meetings/exoplanet_atmospheres",
+    "size": 5305,
+    "sha256": "765087f18c0f8490c77bdaafea6ed3e0dce5e18683eb77eb4029720bfc74e995",
+    "diagnostic": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><m"
+  }
+]
